@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "989326397589",
+    "project_id": "fbc-satartia-frontline-journey",
+    "storage_bucket": "fbc-satartia-frontline-journey.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:989326397589:android:99995235b7bcdd9b5c8b9c",
+        "android_client_info": {
+          "package_name": "app.android.fbcsatartiafrontlinejourney"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBXcw-5rnqSCNGquS_n5d2Rq55IPlWjRwE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
